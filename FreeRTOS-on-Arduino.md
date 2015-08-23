@@ -1,3 +1,3 @@
 # How to use FreeRTOS on Arduino
 
-## Example
+## Example 1
